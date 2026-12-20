@@ -39,7 +39,13 @@ h(n)=h_d (n)⋅w(n)
 
 # MATLAB CODE :
 
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (8)" src="https://github.com/user-attachments/assets/644198d7-759e-4243-b8d0-2ae0d6858572" />
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (9)" src="https://github.com/user-attachments/assets/91427071-9a67-4647-b189-29bb55e2c740" />
+
 # OUTPUT GRAPH :
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (7)" src="https://github.com/user-attachments/assets/500dc0b8-c985-4044-94cb-29a824df6262" />
 
 # RESULT :
 The FIR filter was designed using Rectangular window.
