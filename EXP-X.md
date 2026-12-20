@@ -32,9 +32,10 @@ brain injuries. MATLAB provides efficient tools for signal visualization and pro
 
 # MAT LAB CODE :
 
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (19)" src="https://github.com/user-attachments/assets/e06db36a-43fb-42de-b6fc-d7f15ea42473" />
 
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM" src="https://github.com/user-attachments/assets/145acf95-230a-4cc2-b231-eb5372a649a9" />
 
-![Uploading WhatsApp Image 2026-12-20 at 9.24.22 AM.jpeg…]()
 
 # OUTPUT GRAPH :
 
