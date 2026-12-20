@@ -50,7 +50,15 @@ Key Features of DIT-FFT :
 
 # MATLAB CODE:
 
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (7)" src="https://github.com/user-attachments/assets/37952248-4152-449d-b5b5-955812ee77e9" />
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (8)" src="https://github.com/user-attachments/assets/6c8d9d58-032f-4e17-a52f-bf2423272546" />
+
 # OUTPUT GRAPH :
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (9)" src="https://github.com/user-attachments/assets/67923a82-8a1f-4843-b9ba-d5ad248c79d5" />
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (10)" src="https://github.com/user-attachments/assets/ccd1987d-acba-4f13-8f5f-e0be92df3bd3" />
 
 # RESULT:
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Time (DIT) FFT algorithm in MATLAB.
